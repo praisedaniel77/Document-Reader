@@ -38,5 +38,12 @@ class MetaQuestKnowledge():
 			verbose=True,
 			knowledge_sources=[
 				pdf_source
-			]
+			],
+			embedder={
+				"provider": "ollama",
+				"config": {
+					"model": "nomic-embed-text",
+					"url": "http://localhost:11434/api/embeddings"
+				}
+			}
 		)
