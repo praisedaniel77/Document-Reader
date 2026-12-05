@@ -60,3 +60,5 @@ Change the question in `src/<package_name>/main.py`.
 ## Credits
 
 Based on the CrewAI examples repository and the AI-assisted DevOps series by Abhishek Veeramalla and Krish Naik.
+
+Demo video: https://www.loom.com/share/6338e54e11d644f9be3b87ee05acb8cd
